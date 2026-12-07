@@ -1,0 +1,4 @@
+D101|Dr. Arun|Cardiologist|MD, DM (Cardiology)|Mon - Sat|Room 101
+D102|Dr. Priya|Dermatologist|MD (Dermatology)|Mon - Sat|Room 102
+D103|Dr. Rahul|Neurologist|MD, DM (Neurology)|Mon - Sat|Room 201
+D104|Dr. Sneha|General Physician|MBBS, MD (General Medicine)|Mon - Sat|Room 104
